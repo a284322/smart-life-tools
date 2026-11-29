@@ -1594,33 +1594,69 @@ body.fortune .luck-mesh--slim .luck-mesh-box { background: #fffdf8; }
   border-style: dashed;
 }
 
-/* ---------- 상단 강조: 연말정산 계산기 ---------- */
-.site-nav a[data-nav="calc"] {
-  position: sticky;
-  left: 0;
-  z-index: 5;
+/* ---------- 게임 사이트로 건너가는 안내 ---------- */
+.cross-promo { padding: 6px 0 34px; }
+.cross-promo-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 22px;
+  border-radius: var(--radius);
+  background: var(--white);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+.cross-promo-title { margin: 0 0 4px; font-size: 16.5px; font-weight: 800; color: var(--ink); }
+.cross-promo-desc { margin: 0; font-size: 14px; color: var(--muted); max-width: 58ch; }
+.cross-promo-btn {
   display: inline-flex;
   align-items: center;
-  padding: 7px 15px;
-  margin: -6px 0;
-  border-radius: 999px;
-  background: var(--blue-dark);
+  gap: 8px;
+  flex: 0 0 auto;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  background: var(--emerald);
   color: #fff !important;
   font-weight: 800;
-  font-size: .93em;
-  letter-spacing: -.01em;
-  box-shadow: 0 6px 16px -6px rgba(29, 78, 216, .6);
+  font-size: 15px;
+  box-shadow: 0 8px 18px -10px rgba(5, 150, 105, .8);
 }
-.site-nav a[data-nav="calc"]:hover,
-.site-nav a[data-nav="calc"].is-active {
-  background: var(--blue);
-  color: #fff !important;
-}
-@media (max-width: 860px) {
-  .site-nav a[data-nav="calc"] { padding: 6px 13px; font-size: .95em; }
+.cross-promo-btn:hover { background: #047857; text-decoration: none; }
+
+.footer-games { padding: 16px 0 2px; border-top: 1px solid rgba(148, 163, 184, .22); }
+.footer-games-title { margin: 0; font-size: 13.5px; font-weight: 800; color: #fff; }
+.footer-games-desc { margin: 2px 0 8px; font-size: 12.5px; color: #94a3b8; }
+
+@media (max-width: 560px) {
+  .cross-promo-inner { padding: 18px; }
+  .cross-promo-btn { width: 100%; justify-content: center; }
 }
 
-/* ---------- 게임 사이트로 건너가는 안내 ---------- */
+/* ---------- 헤더 바로가기(게임 사이트) ---------- */
+.header-jump {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--emerald);
+  color: #fff !important;
+  font-size: 13.5px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 6px 14px -8px rgba(5, 150, 105, .9);
+}
+.header-jump:hover { background: #047857; text-decoration: none; }
+@media (max-width: 640px) {
+  .header-jump { margin-left: 6px; padding: 7px 11px; font-size: 12.5px; gap: 3px; }
+}
+@media (max-width: 380px) {
+  .header-jump span[aria-hidden] { display: none; }
+}/* ---------- 게임 사이트로 건너가는 안내 ---------- */
 .cross-promo { padding: 6px 0 34px; }
 .cross-promo-inner {
   display: flex;
