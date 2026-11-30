@@ -37,7 +37,7 @@
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css?v=20261129d">
-<link rel="stylesheet" href="fortune.css">
+<link rel="stylesheet" href="fortune.css?v=20261130a">
 
 <meta name="naver-site-verification" content="15ac2f25795a5444a1af3225a831af4b8e3e77b3" />
 
@@ -162,7 +162,7 @@
           "name": "사주풀이와 신년운세는 어떻게 다른가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "사주풀이는 태어난 연·월·일·시 네 기둥으로 평생의 틀과 대운을 보는 풀이이고, 신년운세는 그 틀 위에 2027년이라는 한 해가 어떻게 얹히는지를 보는 것입니다. 이 페이지는 생년월일로 년주와 일주를 구해 2027년의 십성과 지지 관계만 계산하는 간단한 신년운세이며, 전문 사주 감정을 대신하지 않습니다."
+            "text": "사주풀이는 태어난 연·월·일·시 네 기둥으로 평생의 틀과 대운을 보는 풀이이고, 신년운세는 그 틀 위에 2027년이라는 한 해가 어떻게 얹히는지를 보는 것입니다. 이 페이지는 네 기둥의 사주 원국과 오행 균형, 분기별 흐름까지 보여 주지만 평생의 대운을 짚지는 않고 2027년의 십성과 지지 관계만 계산하는 신년운세이며, 전문 사주 감정을 대신하지 않습니다."
           }
         },
         {
@@ -335,6 +335,42 @@
 
     <div class="f-lucks" id="fLucks"></div>
 
+    <!-- 사주 원국 & 오행 균형 -->
+    <section class="f-panel f-saju" aria-labelledby="fSajuTitle">
+      <div class="f-panel-head">
+        <h3 id="fSajuTitle">사주 원국과 오행 균형</h3>
+        <span>태어난 네 기둥</span>
+      </div>
+      <p class="f-panel-sub">연·월·일·시 네 기둥의 천간과 지지, 그리고 다섯 기운이 어느 쪽으로 치우쳤는지 봅니다.</p>
+      <div class="f-pillars" id="fPillars"></div>
+      <p class="f-saju-note" id="fSajuNote"></p>
+      <div class="f-elems" id="fElemBars"></div>
+      <p class="f-elem-note" id="fElemNote"></p>
+    </section>
+
+    <!-- 일간과 2027 세운 -->
+    <section class="f-panel f-day" aria-labelledby="fDayTitle">
+      <div class="f-panel-head">
+        <h3 id="fDayTitle">일간으로 보는 2027년</h3>
+        <span>나와 정미년</span>
+      </div>
+      <p class="f-panel-sub" id="fDaySub"></p>
+      <p class="f-deep-p" id="fDayTrait"></p>
+      <div class="f-chips" id="fDayChips"></div>
+      <p class="f-deep-p" id="fDayGod"></p>
+      <p class="f-deep-p f-deep-p--rel" id="fDayRel"></p>
+    </section>
+
+    <!-- 분야별 심층 풀이 -->
+    <section class="f-panel" aria-labelledby="fDeepTitle">
+      <div class="f-panel-head">
+        <h3 id="fDeepTitle">분야별 심층 풀이</h3>
+        <span>2027 정미년 기준</span>
+      </div>
+      <p class="f-panel-sub">총운부터 건강까지, 올해 어디에 힘을 주면 좋을지 풀었습니다.</p>
+      <div class="f-deep" id="fDeep"></div>
+    </section>
+
     <section class="f-panel" aria-labelledby="fMonthTitle">
       <div class="f-panel-head">
         <h3 id="fMonthTitle">2027년 월별 흐름</h3>
@@ -354,6 +390,15 @@
           <p id="fBadNote">—</p>
         </div>
       </dl>
+    </section>
+
+    <section class="f-panel" aria-labelledby="fQTitle">
+      <div class="f-panel-head">
+        <h3 id="fQTitle">2027년 분기별 흐름</h3>
+        <span>세 달씩 묶어 보기</span>
+      </div>
+      <p class="f-panel-sub">1~3월, 4~6월, 7~9월, 10~12월을 세 달씩 묶어 본 큰 흐름입니다. 위의 월별 그래프와 같이 보면 좋습니다.</p>
+      <div class="f-quarters" id="fQuarters"></div>
     </section>
 
     <section class="f-panel" aria-labelledby="fLuckyTitle">
@@ -377,6 +422,20 @@
         </div>
       </dl>
       <p class="f-lucky-note" id="fLuckyNote"></p>
+    </section>
+
+    <!-- 개운 습관 · 피해야 할 것 -->
+    <section class="f-panel" aria-labelledby="fHabitTitle">
+      <div class="f-panel-head">
+        <h3 id="fHabitTitle">올해의 개운 습관</h3>
+        <span>부족한 기운 채우기</span>
+      </div>
+      <p class="f-panel-sub" id="fHabitsNote"></p>
+      <ol class="f-habits" id="fHabits"></ol>
+      <div class="f-avoid">
+        <p class="f-avoid-title">피해야 할 것</p>
+        <p id="fAvoid"></p>
+      </div>
     </section>
 
     <div class="f-actions">
@@ -484,8 +543,8 @@
 
     <ol class="steps">
       <li>
-        <h3>생년월일 → 간지</h3>
-        <p>음력 생일은 한국천문연구원 기준 음양력 자료로 양력으로 바꾸고, 설날을 기준으로 태어난 해의 간지(년주)와 그날의 일진(일주)을 구합니다.</p>
+        <h3>생년월일 → 사주 네 기둥</h3>
+        <p>음력 생일은 한국천문연구원 기준 음양력 자료로 양력으로 바꾸고, 설날을 기준으로 년주, 절기로 월주, 그날의 일진으로 일주를 구합니다. 태어난 시간을 넣으면 시주까지 세워 여덟 글자의 사주 원국을 만듭니다.</p>
       </li>
       <li>
         <h3>2027 정미와의 관계</h3>
@@ -500,8 +559,8 @@
         <p>2027년의 열두 달을 각 달의 지지와 내 지지의 관계로 견줘 맑은 달과 조심할 달을 가립니다. 절기 기준이라 실제 달력과 며칠 차이가 날 수 있습니다.</p>
       </li>
       <li>
-        <h3>행운의 열쇠</h3>
-        <p>년주·월지·일주·시주에 들어 있는 오행을 세어 가장 적은 기운을 찾고, 그 기운의 색·숫자·방향을 행운의 열쇠로 제안합니다.</p>
+        <h3>오행 균형과 행운의 열쇠</h3>
+        <p>네 기둥의 천간·지지 여덟 글자에 든 오행을 세어 비율을 내고(월지는 계절이라 한 번 더 셈), 가장 적은 기운을 찾아 그 기운의 색·숫자·방향과 생활 습관을 행운의 열쇠로 제안합니다.</p>
       </li>
     </ol>
   </section>
@@ -527,7 +586,7 @@
       <article class="info-card">
         <span class="info-tag">사주</span>
         <h3>사주풀이와 신년운세의 차이</h3>
-        <p>사주풀이는 태어난 연·월·일·시 네 기둥으로 평생의 틀과 대운을 보는 풀이이고, 신년운세는 그 틀 위에 2027년이라는 한 해가 어떻게 얹히는지를 봅니다. 여기서는 생년월일로 년주와 일주를 구해 2027년의 십성과 지지 관계만 계산하는 간단한 신년운세라, 전문 사주 감정을 대신하지 않습니다.</p>
+        <p>사주풀이는 태어난 연·월·일·시 네 기둥으로 평생의 틀과 대운을 보는 풀이이고, 신년운세는 그 틀 위에 2027년이라는 한 해가 어떻게 얹히는지를 봅니다. 이 페이지는 네 기둥의 사주 원국과 오행 균형까지 보여 주지만 평생의 대운을 짚지는 않고, 2027 정미년의 십성과 지지 관계만 계산하는 신년운세라 전문 사주 감정을 대신하지 않습니다.</p>
       </article>
     </div>
 
@@ -592,7 +651,7 @@
         </details>
         <details>
           <summary>사주풀이와 신년운세는 어떻게 다른가요?</summary>
-          <p>사주풀이는 태어난 연·월·일·시 네 기둥으로 평생의 틀과 대운을 보는 풀이이고, 신년운세는 그 틀 위에 2027년이라는 한 해가 어떻게 얹히는지를 보는 것입니다. 이 페이지는 생년월일로 년주와 일주를 구해 2027년의 십성과 지지 관계만 계산하는 간단한 신년운세이며, 전문 사주 감정을 대신하지 않습니다.</p>
+          <p>사주풀이는 태어난 연·월·일·시 네 기둥으로 평생의 틀과 대운을 보는 풀이이고, 신년운세는 그 틀 위에 2027년이라는 한 해가 어떻게 얹히는지를 보는 것입니다. 이 페이지는 네 기둥의 사주 원국과 오행 균형, 분기별 흐름까지 보여 주지만 평생의 대운을 짚지는 않고 2027년의 십성과 지지 관계만 계산하는 신년운세이며, 전문 사주 감정을 대신하지 않습니다.</p>
         </details>
         <details>
           <summary>2027년 삼재띠는 어느 띠인가요?</summary>
@@ -710,7 +769,7 @@
 </footer>
 
 <script src="vendor/kor-lunar.min.js" defer></script>
-<script src="fortune.js" defer></script>
+<script src="fortune.js?v=20261130a" defer></script>
 <script src="nav.js?v=20261128i" defer></script>
 </body>
 </html>
