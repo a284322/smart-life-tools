@@ -7,12 +7,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 HEADER_ITEMS = [
     ("index.html", "calc", '연말정산<span class="nav-long"> 계산기</span>'),
     ("calculator.html", "life", '생활계산기'),
-    ("car-tax.html", "cartax", '자동차세<span class="nav-long"> 연납</span>'),
-    ("unemployment.html", "unemp", '실업급여<span class="nav-long"> 계산</span>'),
-    ("subsidy.html", "subsidy", '내 지원금<span class="nav-long"> 찾기</span>'),
-    ("fortune.html", "fortune", '<span class="nav-long">2027 </span>신년운세'),
-    ("tojeong.html", "tojeong", '토정비결'),
-    ("tarot.html", "tarot", '타로<span class="nav-long">·궁합</span>'),
+    ("car-tax.html", "cartax", '자동차세'),
+    ("unemployment.html", "unemp", '실업급여'),
+    ("subsidy.html", "subsidy", '지원금'),
+    ("salary.html", "salary", '연봉<span class="nav-long">·퇴직금</span>'),
+    ("pension.html", "pension", '연금<span class="nav-long">·4대보험</span>'),
+    ("realestate.html", "realty", '부동산<span class="nav-long"> 계산</span>'),
 ]
 
 FOOTER_ITEMS = [
@@ -21,9 +21,10 @@ FOOTER_ITEMS = [
     ("car-tax.html", "자동차세 연납"),
     ("unemployment.html", "실업급여 계산기"),
     ("subsidy.html", "내 지원금 찾기"),
-    ("fortune.html", "2027 신년운세"),
-    ("tojeong.html", "2027 토정비결"),
-    ("tarot.html", "타로·궁합"),
+    ("salary.html", "연봉·퇴직금"),
+    ("pension.html", "국민연금·4대보험"),
+    ("realestate.html", "취득세·복비"),
+    ("https://fortune.niceluckydays.com/", "운세·사주 (신년운세·토정비결·타로·삼재) ↗"),
     ("about.html", "사이트 소개"),
     ("privacy.html", "개인정보처리방침"),
 ]
