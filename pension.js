@@ -5,8 +5,9 @@
    - 지급률: 10년 50% → 20년 100%(1년당 5%p), 20년 초과 1년당 5% 가산
    - 조기 1년당 6% 감액(최대 30%), 연기 1년당 7.2% 가산(최대 36%)
    - 부양가족연금: 배우자 월 25,550원, 자녀·부모 1명당 17,030원
-   - 4대보험: 2026년 국민연금 9.5%(2027년 10%), 건강 7.19%,
-     장기요양 소득의 0.9448%, 고용보험 실업급여 1.8%, 산재 사업주 전액
+   - 4대보험: 2026년 국민연금 9.5%(2027년 10%), 건강 7.19%(2027년 동결),
+     장기요양 소득의 0.9448%(2026년) → 0.9994%(2027년 확정, 근로자 0.4997%),
+     고용보험 실업급여 1.8%, 산재 사업주 전액
    모든 계산은 브라우저 안에서만 이루어지며 입력값은 전송·저장되지 않습니다.
    ========================================================= */
 (function () {
@@ -18,7 +19,8 @@
 
   var RATES = {
     2026: { pension: 0.0475, health: 0.03595, ltc: 0.004724, employment: 0.009, label: '2026년' },
-    2027: { pension: 0.05, health: 0.03595, ltc: 0.004724, employment: 0.009, label: '2027년' }
+    // 2027년 장기요양보험료율 0.9994%(보건복지부 2026.10.30 확정)의 근로자 부담분 0.4997%
+    2027: { pension: 0.05, health: 0.03595, ltc: 0.004997, employment: 0.009, label: '2027년' }
   };
 
   function nf(n) { return Math.round(n).toLocaleString('ko-KR'); }
@@ -250,7 +252,7 @@
     rows.push(row('국민연금 (' + (r.rates.pension * 100).toFixed(2) + '% × 2)',
       won(it.pension * 2), { small: '근로자 ' + won(it.pension) + ' · 사업주 ' + won(it.pension) }));
     rows.push(row('건강보험 (7.19%)', won(it.health * 2), { small: '근로자 ' + won(it.health) + ' · 사업주 ' + won(it.health) }));
-    rows.push(row('장기요양 (0.9448%)', won(it.ltc * 2), { small: '근로자 ' + won(it.ltc) + ' · 사업주 ' + won(it.ltc) }));
+    rows.push(row('장기요양 (' + (r.rates.ltc * 2 * 100).toFixed(4) + '%)', won(it.ltc * 2), { small: '근로자 ' + won(it.ltc) + ' · 사업주 ' + won(it.ltc) }));
     rows.push(row('고용보험 실업급여 (1.8%)', won(it.employment * 2), { small: '근로자 ' + won(it.employment) + ' · 사업주 ' + won(it.employment) }));
     rows.push(row('고용안정·직업능력개발 (' + (sizeRate * 100).toFixed(2) + '%)', won(it.stable), { small: '사업주만 부담' }));
     rows.push(row('산재보험 (' + injuryRate.toFixed(2) + '%)', won(it.injury), { small: '사업주만 부담' }));
