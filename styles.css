@@ -1828,79 +1828,146 @@ html { scroll-padding-top: calc(var(--family-bar-h) + 72px); }
 @media print {
   .family-bar { display: none !important; }
 }
-/* ---------- 쿠팡 파트너스 배너 */
+/* ---------- 쿠팡 파트너스 배너 (상품 카드 3종) */
 .coupang-banner {
   padding: 8px 0 32px;
 }
-.coupang-banner-inner {
+.cp-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 14px;
+}
+.cp-brand {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-  padding: 22px 24px;
-  border: 1px solid #f6d3b4;
-  border-radius: 18px;
-  background: linear-gradient(135deg, #fff6ea 0%, #ffe9d6 100%);
-  text-decoration: none;
-  color: inherit;
-  transition: transform .15s ease, box-shadow .15s ease;
-}
-.coupang-banner-inner:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 10px 22px rgba(200, 90, 40, .12);
-}
-.cb-copy {
+  gap: 8px;
   min-width: 0;
+  flex-wrap: wrap;
 }
-.cb-eyebrow {
+.cp-ad {
+  flex: 0 0 auto;
+  padding: 1px 4px 0;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: .3px;
+  color: #8f8f8f;
+}
+.cp-logo {
   display: block;
-  margin: 0 0 6px;
+  height: 18px;
+  width: auto;
+}
+.cp-title {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -.3px;
+  color: #111;
+}
+.cp-more {
+  flex: 0 0 auto;
   font-size: 13px;
   font-weight: 700;
-  color: #b4471f;
-  letter-spacing: .2px;
-  line-height: 1.4;
+  color: #346aff;
+  text-decoration: none;
+  white-space: nowrap;
 }
-.cb-title {
-  display: block;
-  margin: 0 0 5px;
-  font-size: 19px;
-  font-weight: 800;
-  color: #2b1a11;
-  line-height: 1.35;
-  letter-spacing: -.2px;
+.cp-more:hover {
+  text-decoration: underline;
 }
-.cb-desc {
-  display: block;
-  margin: 0;
-  font-size: 14px;
-  color: #6d5646;
-  line-height: 1.55;
+.cp-sub {
+  margin: 7px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8f8f8f;
   word-break: keep-all;
 }
-.cb-btn {
-  flex: 0 0 auto;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 48px;
-  padding: 0 22px;
-  border-radius: 999px;
-  background: #e52528;
-  color: #fff;
-  font-size: 15px;
-  font-weight: 700;
-  white-space: nowrap;
-  box-shadow: 0 6px 14px rgba(229, 37, 40, .2);
+.cp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
-.coupang-banner-inner:hover .cb-btn {
-  background: #c81f22;
+.cp-item {
+  min-width: 0;
+}
+.cp-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ececec;
+  border-radius: 14px;
+  background: #fff;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+.cp-card:hover {
+  border-color: #ffc9a3;
+  box-shadow: 0 10px 22px rgba(229, 37, 40, .1);
+  transform: translateY(-1px);
+}
+.cp-thumb {
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fafafa;
+}
+.cp-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+.cp-info {
+  display: block;
+  min-width: 0;
+  padding: 10px 2px 0;
+}
+.cp-name {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #333;
+  word-break: keep-all;
+}
+.cp-prices {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin: 8px 0 0;
+}
+.cp-off {
+  font-size: 14px;
+  font-weight: 800;
+  color: #e52528;
+}
+.cp-price {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -.3px;
+  color: #111;
+}
+.cp-rocket {
+  display: block;
+  height: 13px;
+  width: auto;
+  margin: 7px 0 0;
 }
 .cb-disclosure {
-  margin: 10px 2px 0;
+  margin: 12px 2px 0;
   font-size: 12px;
   line-height: 1.55;
   color: #8d8d8d;
@@ -1908,27 +1975,67 @@ html { scroll-padding-top: calc(var(--family-bar-h) + 72px); }
   word-break: keep-all;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 720px) {
   .coupang-banner {
-    padding: 4px 0 22px;
+    padding: 4px 0 24px;
   }
-  .coupang-banner-inner {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 14px;
-    padding: 18px 16px;
-    border-radius: 16px;
+  .cp-head {
+    align-items: center;
+    margin-bottom: 10px;
   }
-  .cb-title {
-    font-size: 16px;
+  .cp-logo {
+    height: 16px;
   }
-  .cb-desc {
+  .cp-title {
+    font-size: 14px;
+  }
+  .cp-more {
+    font-size: 12px;
+  }
+  .cp-sub {
+    margin-top: 5px;
+    font-size: 11px;
+  }
+  .cp-grid {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+  }
+  .cp-grid::-webkit-scrollbar {
+    display: none;
+  }
+  .cp-item {
+    flex: 0 0 46%;
+    max-width: 168px;
+    scroll-snap-align: start;
+  }
+  .cp-card {
+    padding: 9px;
+    border-radius: 12px;
+  }
+  .cp-info {
+    padding: 8px 1px 0;
+  }
+  .cp-name {
+    font-size: 12.5px;
+  }
+  .cp-prices {
+    margin-top: 6px;
+  }
+  .cp-off {
     font-size: 13px;
   }
-  .cb-btn {
-    width: 100%;
-    min-height: 46px;
-    font-size: 14px;
+  .cp-price {
+    font-size: 15px;
+  }
+  .cp-rocket {
+    height: 12px;
+    margin-top: 5px;
   }
   .cb-disclosure {
     margin-top: 8px;
