@@ -28,28 +28,32 @@
 }
 @media(max-width:354px){#nld-partner .nld-product{flex-direction:column;text-align:center}#nld-partner .nld-product .nld-caption{align-items:center}}
 @media print{#nld-partner{display:none!important}}
+/* 수수료 안내 원본. PC에서는 한 줄, 휴대폰에서는 쉼표를 기준으로 줄바꿈한다. */
+#auto-supplies { display: flow-root; scroll-margin-top: 135px; }
 #nld-partner { container-type: inline-size; }
 #nld-partner .nld-disclosure {
-  --u: .625px;
+  --u: .51px;
   display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
-  box-sizing: border-box; background: white; padding: 7px 0; margin: 0 auto 12px;
-  border-left: 4px solid #ddd; line-height: 0; font-size: 0;
+  box-sizing: border-box; background: white; padding: 5px 0; margin: 0 auto 8px;
+  border-left: 3px solid #ddd; line-height: 0; font-size: 0;
 }
 #nld-partner .nld-disclosure span {
-  display: block; flex: none; height: calc(var(--u) * 51); margin: 0; padding: 0;
+  display: block; flex: none; height: calc(var(--u) * 42); margin: 0; padding: 0;
   background: url("reading-disclosure.png") no-repeat;
   background-size: calc(var(--u) * 1748) calc(var(--u) * 72);
-  background-position: calc(var(--u) * var(--offset)) calc(var(--u) * -10);
+  background-position: calc(var(--u) * var(--offset)) calc(var(--u) * -17);
   width: calc(var(--u) * var(--w));
 }
-#nld-partner .nld-disclosure span:first-child { --offset: -202; --w: 306; }
-#nld-partner .nld-disclosure span:nth-child(2) { --offset: -508; --w: 305; }
-#nld-partner .nld-disclosure span:last-child { --offset: -813; --w: 380; }
-@container (max-width: 244px) {
-  #nld-partner .nld-disclosure { --u: .55px; }
+#nld-partner .nld-disclosure span:first-child { --offset: -202; --w: 498; }
+#nld-partner .nld-disclosure span:nth-child(2) { --offset: -700; --w: 493; }
+#nld-partner .nld-disclosure span:last-child { display: none; }
+@container (max-width: 260px) {
+  #nld-partner .nld-disclosure span:first-child { --offset: -202; --w: 306; }
+  #nld-partner .nld-disclosure span:nth-child(2) { --offset: -508; --w: 305; }
+  #nld-partner .nld-disclosure span:last-child { display: block; --offset: -813; --w: 380; }
 }
-@container (max-width: 216px) {
-  #nld-partner .nld-disclosure, #nld-partner .nld-disclosure + div { display: none; }
+@container (max-width: 200px) {
+  #nld-partner .nld-disclosure, #nld-partner .nld-disclosure + div { display:none; }
 }
 @media (forced-colors: active) {
   #nld-partner .nld-disclosure { forced-color-adjust: none; }
