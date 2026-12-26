@@ -37,7 +37,7 @@ def header_nav(active):
         else:
             lines.append(f'      <a href="{href}" data-nav="{key}">{label}</a>')
     lines.append('    </nav>')
-    return "\n".join(lines)
+    return "\n".join(lines).replace('href="index.html"', 'href="/"')
 
 def footer_nav():
     lines = ['    <nav class="footer-nav" aria-label="바닥글 메뉴">']
@@ -45,7 +45,7 @@ def footer_nav():
         lines.append(f'      <a href="{href}">{label}</a>')
     lines.append('      <a href="mailto:a284322@gmail.com">문의 a284322@gmail.com</a>')
     lines.append('    </nav>')
-    return "\n".join(lines)
+    return "\n".join(lines).replace('href="index.html"', 'href="/"')
 
 HEADER_RE = re.compile(r'    <nav class="site-nav"[^>]*>.*?</nav>', re.S)
 FOOTER_RE = re.compile(r'    <nav class="footer-nav"[^>]*>.*?</nav>', re.S)

@@ -11,7 +11,7 @@
   if (!nav) return;
 
   var file = (location.pathname.split('/').pop() || 'index.html');
-  if (file === '') file = 'index.html';
+  if (file === 'index.html') file = '/';
 
   var links = nav.querySelectorAll('a[data-nav]');
   var active = nav.querySelector('a.is-active');
