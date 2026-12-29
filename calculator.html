@@ -11,8 +11,8 @@
   gtag('config', 'G-ZX4R8GGZR8');
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>무료 생활계산기 – 월급 실수령액·대출이자·퇴직금 한 번에 | 스마트 라이프 툴즈</title>
-<meta name="description" content="회원가입 없이 무료! 2027년 4대보험 요율을 반영한 월급 실수령액, 원리금균등·원금균등별 대출이자, 1일 평균임금으로 계산하는 퇴직금을 한 페이지에서 10초 만에 계산하고 연봉별 실수령액표도 확인하세요.">
+<title>생활계산기 – 대출이자·월급 실수령액표·세전 퇴직금 | 스마트 라이프 툴즈</title>
+<meta name="description" content="대출 상환방식 3가지의 월 납입금과 총이자를 비교합니다. 월급 계산과 연봉별 실수령액표는 2026년 기준이며, 퇴직금 탭에서는 세전 금액을 확인할 수 있습니다.">
 <meta name="keywords" content="월급 실수령액 계산기, 2026 연봉 실수령액표, 연봉 실수령액 계산, 대출이자 계산기, 원리금균등 계산, 원금균등 계산, 만기일시상환 이자, 퇴직금 계산기, 평균임금 계산, 4대보험 요율 2026, 국민연금 4.75%, 건강보험료 3.595%">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="스마트 라이프 툴즈">
@@ -23,13 +23,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="스마트 라이프 툴즈">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="무료 생활계산기 – 월급 실수령액·대출이자·퇴직금 한 번에 | 스마트 라이프 툴즈">
-<meta property="og:description" content="회원가입 없이 무료! 2027년 4대보험 요율을 반영한 월급 실수령액, 원리금균등·원금균등별 대출이자, 1일 평균임금으로 계산하는 퇴직금을 한 페이지에서 10초 만에 계산하고 연봉별 실수령액표도 확인하세요.">
+<meta property="og:title" content="생활계산기 – 대출이자·월급 실수령액표·세전 퇴직금 | 스마트 라이프 툴즈">
+<meta property="og:description" content="대출 상환방식 3가지의 월 납입금과 총이자를 비교합니다. 월급 계산과 연봉별 실수령액표는 2026년 기준이며, 퇴직금 탭에서는 세전 금액을 확인할 수 있습니다.">
 <meta property="og:url" content="https://tools.niceluckydays.com/calculator.html">
 <meta property="og:image" content="https://tools.niceluckydays.com/assets/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="무료 생활계산기 – 월급 실수령액·대출이자·퇴직금 한 번에 | 스마트 라이프 툴즈">
-<meta name="twitter:description" content="회원가입 없이 무료! 2027년 4대보험 요율을 반영한 월급 실수령액, 원리금균등·원금균등별 대출이자, 1일 평균임금으로 계산하는 퇴직금을 한 페이지에서 10초 만에 계산하고 연봉별 실수령액표도 확인하세요.">
+<meta name="twitter:title" content="생활계산기 – 대출이자·월급 실수령액표·세전 퇴직금 | 스마트 라이프 툴즈">
+<meta name="twitter:description" content="대출 상환방식 3가지의 월 납입금과 총이자를 비교합니다. 월급 계산과 연봉별 실수령액표는 2026년 기준이며, 퇴직금 탭에서는 세전 금액을 확인할 수 있습니다.">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css?v=20261207a">
@@ -203,7 +203,7 @@
   <section id="calc" class="calc-section container" aria-labelledby="calcTitle">
     <h2 id="calcTitle" class="sr-only">생활계산기 – 월급 실수령액, 대출이자, 퇴직금 계산기</h2>
 
-    <div class="tabbar" role="tablist" aria-label="계산기 종류 선택">
+    <div id="loan" class="tabbar" role="tablist" aria-label="계산기 종류 선택">
       <button type="button" class="tab-btn is-active" role="tab" id="tabPay" aria-selected="true" aria-controls="panelPay" data-tab="pay">월급 실수령액<small>연봉 → 통장 입금액</small></button>
       <button type="button" class="tab-btn" role="tab" id="tabLoan" aria-selected="false" aria-controls="panelLoan" data-tab="loan" tabindex="-1">대출이자<small>총 이자·월 상환금</small></button>
       <button type="button" class="tab-btn" role="tab" id="tabSeverance" aria-selected="false" aria-controls="panelSeverance" data-tab="severance" tabindex="-1">퇴직금<small>평균임금 → 퇴직금</small></button>
@@ -211,7 +211,7 @@
 
     <!-- ============ 패널 1. 월급 실수령액 ============ -->
     <div class="tab-panel" role="tabpanel" id="panelPay" data-panel="pay" aria-labelledby="tabPay">
-      <p class="panel-intro">예시 값이 채워져 있어요. <strong>내 연봉</strong>으로 바꾸면 바로 다시 계산됩니다. 2026년 4대보험 요율과 소득세를 함께 반영합니다.</p>
+      <p class="panel-intro">이 탭은 <strong>2026년</strong> 기준입니다. 연봉 4,500만원은 4,500으로 입력하세요. 연도를 바꾸려면 <a href="salary.html"><u>2026·2027년 연봉 실수령액 계산기</u></a>에서 원 단위로 입력하세요.</p>
 
       <div class="calc-grid">
         <form class="card form-card" id="payForm" novalidate>
@@ -539,7 +539,7 @@
           </fieldset>
 
           <button type="button" class="calc-btn" data-calc="severance">퇴직금 계산하기</button>
-          <p class="form-foot">세전 퇴직금입니다. 퇴직소득세와 지방소득세는 포함하지 않았습니다.</p>
+          <p class="form-foot">세전 퇴직금입니다. 세후 금액은 <a href="salary.html#severance"><u>퇴직소득세를 포함한 퇴직금 계산기</u></a>에서 확인하세요. 이 페이지는 입사일을 포함하고 연봉 계산기는 다음 날부터 세므로 재직일수와 예상 금액이 달라질 수 있습니다.</p>
         </form>
 
         <aside class="card result-card" id="sevResult" aria-live="polite">
@@ -647,7 +647,7 @@
   <section id="paytable" class="container section section-tint">
     <div class="section-head">
       <h2>2026년 연봉별 월 실수령액표</h2>
-      <p>부양가족 1명(본인), 월 비과세 식대 20만원 기준입니다. 내 조건과 다르면 위 계산기로 확인하세요.</p>
+      <p>본인 1명, 월 비과세 식대 20만원 기준입니다. 연 실수령액은 월 실수령액을 원 단위로 반올림하기 전에 12를 곱한 값입니다.</p>
     </div>
 
     <div class="table-scroll">
@@ -665,14 +665,14 @@
         <tbody>
           <tr><td>2,400만원</td><td>2,000,000원</td><td>174,913원</td><td>11,624원</td><td><strong>1,813,463원</strong></td><td>21,761,556원</td></tr>
           <tr><td>3,000만원</td><td>2,500,000원</td><td>223,500원</td><td>22,906원</td><td><strong>2,253,594원</strong></td><td>27,043,128원</td></tr>
-          <tr><td>3,500만원</td><td>2,916,667원</td><td>263,989원</td><td>49,392원</td><td><strong>2,603,286원</strong></td><td>31,239,432원</td></tr>
-          <tr><td>4,000만원</td><td>3,333,333원</td><td>304,477원</td><td>104,522원</td><td><strong>2,924,334원</strong></td><td>35,092,008원</td></tr>
+          <tr><td>3,500만원</td><td>2,916,667원</td><td>263,989원</td><td>49,392원</td><td><strong>2,603,286원</strong></td><td>31,239,428원</td></tr>
+          <tr><td>4,000만원</td><td>3,333,333원</td><td>304,477원</td><td>104,522원</td><td><strong>2,924,334원</strong></td><td>35,092,012원</td></tr>
           <tr><td>4,500만원</td><td>3,750,000원</td><td>344,968원</td><td>159,945원</td><td><strong>3,245,087원</strong></td><td>38,941,044원</td></tr>
-          <tr><td>5,000만원</td><td>4,166,667원</td><td>385,457원</td><td>215,570원</td><td><strong>3,565,640원</strong></td><td>42,787,680원</td></tr>
+          <tr><td>5,000만원</td><td>4,166,667원</td><td>385,457원</td><td>215,570원</td><td><strong>3,565,640원</strong></td><td>42,787,676원</td></tr>
           <tr><td>6,000만원</td><td>5,000,000원</td><td>466,434원</td><td>332,835원</td><td><strong>4,200,731원</strong></td><td>50,408,772원</td></tr>
-          <tr><td>7,000만원</td><td>5,833,333원</td><td>547,412원</td><td>450,098원</td><td><strong>4,835,823원</strong></td><td>58,029,876원</td></tr>
-          <tr><td>8,000만원</td><td>6,666,667원</td><td>628,391원</td><td>622,695원</td><td><strong>5,415,581원</strong></td><td>64,986,972원</td></tr>
-          <tr><td>1억원</td><td>8,333,333원</td><td>717,038원</td><td>1,017,292원</td><td><strong>6,599,003원</strong></td><td>79,188,036원</td></tr>
+          <tr><td>7,000만원</td><td>5,833,333원</td><td>547,412원</td><td>450,098원</td><td><strong>4,835,823원</strong></td><td>58,029,880원</td></tr>
+          <tr><td>8,000만원</td><td>6,666,667원</td><td>628,391원</td><td>622,695원</td><td><strong>5,415,581원</strong></td><td>64,986,968원</td></tr>
+          <tr><td>1억원</td><td>8,333,333원</td><td>717,038원</td><td>1,017,292원</td><td><strong>6,599,003원</strong></td><td>79,188,040원</td></tr>
         </tbody>
       </table>
     </div>
@@ -725,7 +725,7 @@
       </details>
       <details>
         <summary>식대 비과세 20만원은 무슨 뜻인가요?</summary>
-        <p>회사가 급여와 별도로 지급하는 식대는 월 20만원까지 소득세와 4대보험료를 매기지 않습니다. 그래서 연봉 4,500만원이라도 식대 20만원이 비과세로 처리되면 과세 대상 급여는 월 375만원이 됩니다. 이 계산기의 '월 비과세액'에 20을 넣으면 자동 반영됩니다.</p>
+        <p>월 비과세액이 연봉에 포함돼 있다면 이 칸에 만원 단위로 입력하세요. 예를 들어 연봉 4,500만원을 12개월로 나누면 월 375만원이고, 그중 비과세액 20만원을 빼면 계산에 쓰는 월 과세 급여는 355만원입니다.</p>
       </details>
       <details>
         <summary>계산한 실수령액과 통장에 들어온 금액이 다른 이유는 무엇인가요?</summary>

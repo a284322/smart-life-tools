@@ -11,8 +11,8 @@
   gtag('config', 'G-ZX4R8GGZR8');
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>무료 2027 연봉 실수령액 계산기 – 세금 떼고 월급 얼마? | 스마트 라이프 툴즈</title>
-<meta name="description" content="회원가입 없이 무료! 연봉이나 월급만 넣으면 4대보험과 소득세를 뺀 2027년 월 실수령액이 바로 나옵니다. 식대 비과세와 부양가족을 반영하고, 퇴직금과 퇴직소득세까지 10초 만에 계산하세요.">
+<title>2026·2027 연봉 실수령액 계산기 – 월급 비교와 퇴직소득세 | 스마트 라이프 툴즈</title>
+<meta name="description" content="같은 연봉으로 기준 연도를 바꿔 월 실수령액과 공제 내역을 비교하세요. 연봉 3천만원·5천만원·1억원 예시와 세전·세후 퇴직금 계산을 제공합니다.">
 <meta name="keywords" content="연봉 실수령액 계산기, 2027 연봉 실수령액, 월급 실수령액, 4대보험 계산기, 국민연금 4.75%, 2027 국민연금 10%, 건강보험 7.19%, 장기요양 0.9994%, 장기요양 13.90%, 고용보험 0.9%, 식대 비과세 20만원, 부양가족 공제, 퇴직금 계산기, 퇴직금 계산방법, 평균임금, 퇴직소득세, 근속연수공제, 환산급여공제, 연봉 5000 실수령액">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="스마트 라이프 툴즈">
@@ -23,13 +23,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="스마트 라이프 툴즈">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="무료 2027 연봉 실수령액 계산기 – 세금 떼고 월급 얼마? | 스마트 라이프 툴즈">
-<meta property="og:description" content="회원가입 없이 무료! 연봉이나 월급만 넣으면 4대보험과 소득세를 뺀 2027년 월 실수령액이 바로 나옵니다. 식대 비과세와 부양가족을 반영하고, 퇴직금과 퇴직소득세까지 10초 만에 계산하세요.">
+<meta property="og:title" content="2026·2027 연봉 실수령액 계산기 – 월급 비교와 퇴직소득세 | 스마트 라이프 툴즈">
+<meta property="og:description" content="같은 연봉으로 기준 연도를 바꿔 월 실수령액과 공제 내역을 비교하세요. 연봉 3천만원·5천만원·1억원 예시와 세전·세후 퇴직금 계산을 제공합니다.">
 <meta property="og:url" content="https://tools.niceluckydays.com/salary.html">
 <meta property="og:image" content="https://tools.niceluckydays.com/assets/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="무료 2027 연봉 실수령액 계산기 – 세금 떼고 월급 얼마? | 스마트 라이프 툴즈">
-<meta name="twitter:description" content="회원가입 없이 무료! 연봉이나 월급만 넣으면 4대보험과 소득세를 뺀 2027년 월 실수령액이 바로 나옵니다. 식대 비과세와 부양가족을 반영하고, 퇴직금과 퇴직소득세까지 10초 만에 계산하세요.">
+<meta name="twitter:title" content="2026·2027 연봉 실수령액 계산기 – 월급 비교와 퇴직소득세 | 스마트 라이프 툴즈">
+<meta name="twitter:description" content="같은 연봉으로 기준 연도를 바꿔 월 실수령액과 공제 내역을 비교하세요. 연봉 3천만원·5천만원·1억원 예시와 세전·세후 퇴직금 계산을 제공합니다.">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css?v=20261207a">
@@ -187,14 +187,14 @@
   <section id="calc" class="calc-section container" aria-labelledby="calcTitle">
     <h2 id="calcTitle" class="sr-only">연봉 실수령액·퇴직금 계산기</h2>
 
-    <div class="tabbar two" role="tablist" aria-label="계산기 종류">
+    <div id="severance" class="tabbar two" role="tablist" aria-label="계산기 종류">
       <button type="button" class="tab-btn is-active" data-tab="pay" data-panel="pay" role="tab" aria-selected="true" aria-controls="panelPay">연봉 실수령액<small>세금 떼고 얼마</small></button>
       <button type="button" class="tab-btn" data-tab="severance" data-panel="severance" role="tab" aria-selected="false" aria-controls="panelSeverance">퇴직금<small>그동안 모인 돈</small></button>
     </div>
 
     <!-- ---------- 탭 1: 연봉 실수령액 ---------- -->
     <div class="tab-panel" id="panelPay" data-panel="pay" role="tabpanel">
-      <p class="panel-intro">연봉(또는 월급)과 부양가족 수만 넣으면 <strong>4대보험료·소득세·지방소득세</strong>를 뺀 월 실수령액이 바로 나옵니다. 값을 바꾸면 결과도 즉시 바뀝니다.</p>
+      <p class="panel-intro">처음에는 <strong>2026년</strong>이 선택됩니다. 연봉 또는 월급을 원 단위로 입력하고 연도만 바꿔 보세요. <a href="#yearComparison"><u>같은 연봉의 두 해 실수령액 비교</u></a></p>
 
       <div class="calc-grid">
         <form class="card form-card" id="payForm" novalidate>
@@ -470,21 +470,23 @@
     <p class="table-hint">표는 좌우로 넘겨서 볼 수 있어요.</p>
     <p class="table-note">2025년 4월 국민연금법 개정으로 보험료율이 2026년부터 2033년까지 매년 0.5%포인트씩 오릅니다(근로자·사업주 각 0.25%포인트). 2026년 9.5%, 2027년 10%, 2033년 13%가 됩니다. 2027년 건강보험료율은 7.19%로 동결됐고(건강보험정책심의위원회 2026. 9. 8.), 장기요양보험료율은 소득 대비 0.9994%·건강보험료의 13.90%로 확정됐습니다(장기요양위원회 2026. 10. 30.). 고용보험료율은 아직 고시 전이라 2026년 값(0.9%)을 적용합니다.</p>
 
+    <h3 id="yearComparison">같은 연봉으로 2026년과 2027년 월 실수령액 비교하기</h3>
+    <p class="table-note">본인 1명, 월 비과세 식대 20만원으로 고정하고 이 계산기의 연도만 바꾼 예시입니다. 2027년 계산에는 2026년과 같은 고용보험료율을 가정했습니다. 실제 급여명세서와 차이가 날 수 있습니다.</p>
     <div class="info-grid" style="margin-top:22px">
       <article class="info-card">
-        <span class="info-tag">연봉 3,000만</span>
-        <h3>월 실수령 225만원 안팎</h3>
-        <p>4대보험이 월 22만원, 소득세·지방소득세가 월 2만원 안팎입니다. 식대 20만원을 비과세로 넣으면 조금 더 늘어납니다.</p>
+        <span class="info-tag">연봉 3,000만원</span>
+        <h3>월 6,086원 차이</h3>
+        <p>2026년 2,253,594원<br>2027년 2,247,508원</p>
       </article>
       <article class="info-card">
-        <span class="info-tag">연봉 5,000만</span>
-        <h3>월 실수령 357만원 안팎</h3>
-        <p>공제율은 15% 수준입니다. 연봉이 오를수록 소득세 구간이 올라 공제율도 함께 올라갑니다.</p>
+        <span class="info-tag">연봉 5,000만원</span>
+        <h3>월 9,185원 차이</h3>
+        <p>2026년 3,565,640원<br>2027년 3,556,455원</p>
       </article>
       <article class="info-card">
-        <span class="info-tag">연봉 1억</span>
-        <h3>월 실수령 660만원 안팎</h3>
-        <p>국민연금은 기준소득월액 상한(659만원)까지만 부과되어, 월급이 더 올라도 연금보험료는 늘지 않습니다.</p>
+        <span class="info-tag">연봉 1억원</span>
+        <h3>월 13,761원 차이</h3>
+        <p>2026년 6,599,003원<br>2027년 6,585,242원</p>
       </article>
       <article class="info-card">
         <span class="info-tag">퇴직금</span>
@@ -538,7 +540,7 @@
       </details>
       <details>
         <summary>2027년에는 월급이 줄어드나요?</summary>
-        <p>국민연금 보험료율이 9.5%에서 10%로 올라 근로자 부담이 0.25%포인트 늘어납니다. 월급 300만원이면 월 7,500원, 연 9만원 정도 적어집니다. 건강보험(7.19%)은 2027년 동결이고, 장기요양은 건강보험료의 13.14%에서 13.90%로 올라 300만원 기준 월 820원 정도 더 적지갑니다. 고용보험(0.9%)은 아직 고시 전이라 2026년 요율을 그대로 적용했습니다.</p>
+        <p>국민연금 보험료율이 9.5%에서 10%로 올라 근로자 부담이 0.25%포인트 늘어납니다. 월급 300만원이면 월 7,500원, 연 9만원 정도 적어집니다. 건강보험(7.19%)은 2027년 동결이고, 장기요양은 건강보험료의 13.14%에서 13.90%로 올라 300만원 기준 월 부담액이 약 820원 늘어납니다. 고용보험(0.9%)은 아직 고시 전이라 2026년 요율을 그대로 적용했습니다.</p>
       </details>
       <details>
         <summary>식대 20만원은 왜 비과세인가요?</summary>
